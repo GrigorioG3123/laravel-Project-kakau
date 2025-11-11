@@ -162,7 +162,7 @@
                     <li><a class="dropdown-item" href="#"><i class="fas fa-file-csv me-2"></i>CSV</a></li>
                 </ul>
             </div>
-            <a href="#" class="btn btn-primary">
+            <a href="{{ route('admin.transasauns.create') }}" class="btn btn-primary">
                 <i class="fas fa-plus-circle me-2"></i>Transasaun Foun
             </a>
         </div>
@@ -575,15 +575,15 @@
                                     </td>
                                     <td>
                                         <div class="btn-group">
-                                            <a href="{{ route('admin.transasauns.show', $transasaun->id_transasaun) }}" 
+                                            <a href="{{ route('admin.transasauns.show', $transasaun->id_transasaun) }}"
                                                class="btn btn-info btn-sm" title="Detallu">
                                                 <i class="fas fa-eye"></i>
                                             </a>
-                                            <a href="{{ route('admin.transasauns.edit', $transasaun->id_transasaun) }}" 
+                                            <a href="{{ route('admin.transasauns.edit', $transasaun->id_transasaun) }}"
                                                class="btn btn-warning btn-sm" title="Edita">
                                                 <i class="fas fa-edit"></i>
                                             </a>
-                                            <button type="button" class="btn btn-danger btn-sm" 
+                                            <button type="button" class="btn btn-danger btn-sm"
                                                     data-toggle="modal" data-target="#deleteModal{{ $transasaun->id_transasaun }}"
                                                     title="Deleta">
                                                 <i class="fas fa-trash"></i>
@@ -742,7 +742,7 @@ $(document).ready(function() {
     $('#start_date, #end_date').change(function() {
         const startDate = $('#start_date').val();
         const endDate = $('#end_date').val();
-        
+
         if (startDate && endDate && startDate > endDate) {
             alert('Data husi tenke molok data to\'o!');
             $(this).val('');
